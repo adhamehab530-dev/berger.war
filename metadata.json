@@ -1,0 +1,7 @@
+{
+  "name": "Burger War - Join the War",
+  "description": "A fierce and modern burger restaurant menu with a military-inspired aesthetic. Features a full ordering system and an AI 'Battle Commander' to help you choose your weapon of choice.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
